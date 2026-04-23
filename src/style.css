@@ -1,0 +1,112 @@
+body {
+margin: 0%;
+padding: 0;
+width: 100%;
+height: 100%;
+
+}
+
+.inicio {
+    background-color: rgb(19, 89, 132);
+    background-size: 100%;
+    margin: 0%;
+    margin-top: -5%;
+    text-transform: uppercase;
+    padding: 0;
+    padding-top: 6%;  
+}
+
+#recomendation {
+    text-align: justify;
+    max-width: 10%;
+    position: absolute;
+    margin-left: 4%;
+    margin-top: 4%;
+
+}
+
+#fio {
+    display: block;
+    padding: 1px;
+    margin: 0%;
+    margin-left: 3%;
+    margin-top: 55px;
+}
+
+#titulo {
+    font-family:'Times New Roman', Times, serif;
+    position: absolute;
+    margin: 0%;
+    margin-top: -30%;
+    margin-left: 50%;
+    font-size: 50px;
+    line-height: 0px;
+}
+#titulo p{
+    font-size:20px ;
+    font-style: italic;
+}
+
+#diretor{
+    max-width: 250px;
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    margin: 0%;
+    margin-top:-4%;
+    margin-left: 48%;
+}
+
+.div {
+    color: rgb(19, 89, 132);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 70px;
+    padding: 3%;
+    margin: 0%;
+    margin-left: 30%;
+}
+
+hr{
+    background-color: rgb(19, 89, 132) ;
+    max-width: 38%;
+    margin: 0%;
+    margin-left: 7%;
+    height: 5px;
+}
+
+section{
+    display: flex;
+}
+
+#descricao{
+    color: rgb(19, 89, 132);
+    font-family: 'Times New Roman', Times, serif ;
+    padding: 5%;
+    font-size: 25px;
+    text-align: end;
+    max-width: 500px;
+    margin: 0%;
+    margin-left: 7%;
+    margin-top: 7%;
+}
+
+.fim {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding: 3%;
+    margin: 0%;
+    margin-left: 30%;
+}
+ul{
+    color: rgb(19, 89, 132);
+    list-style:none;
+    text-align: justify;
+}
+footer{
+    background-color: rgb(19, 89, 132);
+  
+}
+
+footer img{
+    padding: 50px;
+    padding-left: 10%;
+}
